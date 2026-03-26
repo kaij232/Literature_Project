@@ -1,0 +1,95 @@
+body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0; /* Light background */
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden; /* Prevent scrollbars */
+        }
+
+        .container {
+            width: 90%;
+            height: 80%;
+            position: relative;
+            background-color: #fff; /* White container */
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .figure {
+            position: absolute;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        /* Main Figure */
+        .main-figure {
+            width: 37%; /* Adjust size as needed */
+            height: 75%; /* Adjust size as needed */
+            top: 10%;
+            left: 33%; /* Center horizontally */
+ 
+        }
+
+        /* Corner Figures */
+        .corner-figure {
+            width: 15%; /* Adjust size as needed */
+            height: 35%; /* Adjust size as needed */
+        }
+
+        .corner-top-left {
+        	height:45%;
+            top: 5%;
+            left: 5%;
+
+        }
+
+        .corner-top-right {
+            top: 5%;
+            right: 5%;
+
+        }
+
+        .corner-bottom-left {
+            bottom: 5%;
+            left: 5%;
+        }
+
+        .corner-bottom-right {
+        height:45%;
+            bottom: 5%;
+            right: 5%;
+		}
+		#videoDuel{
+			position:absolute;
+			width:45%;
+			height:60%;
+			top:5%;
+			left:28%;
+		}
+		#text{
+			font:
+  			italic 1.2rem "Fira Sans",
+  			serif;
+			position:absolute;
+			top:70%;
+			left:1%;
+		}
+		#return{
+			font:
+  			italic 1.2rem "Fira Sans",
+  			serif;
+			position:absolute;
+			top:93%;
+			left:48%;
+		}
+		#PushIOn{
+			position:absolute;
+			width:35%;
+			height:65%;
+			top:1%;
+			left:32%;
+		}
